@@ -13,11 +13,6 @@ export default Alchemy.Stack(
     // Add `domain: "scwrap.example.com"` to serve it on a domain of the account.
     const scwrap = yield* Scwrap.Instance("Scwrap");
 
-    yield* Scwrap.Releases("Scrapers", {
-      from: new URL("./scrapers/", import.meta.url),
-      instance: scwrap,
-    });
-
     return { url: scwrap.url };
   })
 );

@@ -1,23 +1,24 @@
 {
   "name": "scwrap-template",
   "private": true,
-  "description": "A Scwrap instance and its Scrapers in one repository, deployed with alchemy deploy.",
+  "description": "Scwrap collections for an existing or self-hosted instance.",
   "type": "module",
   "packageManager": "pnpm@11.3.0",
   "engines": {
     "node": ">=24.18.0"
   },
   "scripts": {
-    "deploy": "alchemy deploy",
+    "build": "scwrap build --out bundle.scwrap",
+    "provision": "alchemy deploy",
     "destroy": "alchemy destroy",
     "plan": "alchemy plan",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@alchemy.run/cloudflare": "2.0.0-beta.88",
-    "@scwrap/deploy": "0.18.0",
-    "@scwrap/domain": "0.18.0",
-    "@scwrap/instance": "0.18.0",
+    "@scwrap/deploy": "0.19.0",
+    "@scwrap/domain": "0.19.0",
+    "@scwrap/instance": "0.19.0",
     "alchemy": "2.0.0-beta.88",
     "effect": "4.2.0"
   },

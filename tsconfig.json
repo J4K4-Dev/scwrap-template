@@ -13,5 +13,5 @@
     "types": ["node"],
     "verbatimModuleSyntax": true
   },
-  "include": ["alchemy.run.ts", "scrapers/**/*.ts"]
+  "include": ["index.ts", "alchemy.run.ts", "scrapers/**/*.ts"]
 }

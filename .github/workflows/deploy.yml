@@ -1,0 +1,40 @@
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: scwrap-deploy-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      DEPLOY: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.SCWRAP_URL != '' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@ea17c68df8912ef543352723c149a84f56e3d413 # v6.1.0
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - if: env.DEPLOY != 'true'
+        run: pnpm build
+      - if: env.DEPLOY == 'true'
+        uses: J4K4-Dev/scwrap/actions/deploy@908f51f7aad00e8f11261e9d066b5a3a49c5c955 # v0.19.0
+        with:
+          deploy: true
+          instance: ${{ vars.SCWRAP_URL }}
+          deploy-token: ${{ secrets.SCWRAP_DEPLOY_TOKEN }}
