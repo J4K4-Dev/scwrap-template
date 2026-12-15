@@ -1,6 +1,6 @@
 # Scwrap collection starter
 
-Deploy one bundle to an existing [Scwrap](https://scwrap.dev) 0.19.0 instance or host your own.
+Deploy one bundle to an existing [Scwrap](https://scwrap.dev) 0.20.0 instance or host your own.
 
 Create a repository from this template. With Node.js 24.18+ and pnpm 11.3.0, run `pnpm install`, `pnpm typecheck` and `pnpm build`. The build writes `bundle.scwrap` without credentials.
 

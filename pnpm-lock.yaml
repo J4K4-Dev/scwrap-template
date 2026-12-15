@@ -15,14 +15,14 @@ importers:
         specifier: 2.0.0-beta.88
         version: 2.0.0-beta.88(@cloudflare/workers-types@5.20261210.1)(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(@types/node@24.13.6)(alchemy@2.0.0-beta.88(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(effect@4.2.0)(ws@8.23.2))(effect@4.2.0)(typescript@7.0.2)
       '@scwrap/deploy':
-        specifier: 0.19.0
-        version: 0.19.0(effect@4.2.0)
+        specifier: 0.20.0
+        version: 0.20.0(effect@4.2.0)
       '@scwrap/domain':
-        specifier: 0.19.0
-        version: 0.19.0(effect@4.2.0)
+        specifier: 0.20.0
+        version: 0.20.0(effect@4.2.0)
       '@scwrap/instance':
-        specifier: 0.19.0
-        version: 0.19.0(@alchemy.run/cloudflare@2.0.0-beta.88(@cloudflare/workers-types@5.20261210.1)(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(@types/node@24.13.6)(alchemy@2.0.0-beta.88(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(effect@4.2.0)(ws@8.23.2))(effect@4.2.0)(typescript@7.0.2))(alchemy@2.0.0-beta.88(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(effect@4.2.0)(ws@8.23.2))(effect@4.2.0)(redis@6.4.0)
+        specifier: 0.20.0
+        version: 0.20.0(@alchemy.run/cloudflare@2.0.0-beta.88(@cloudflare/workers-types@5.20261210.1)(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(@types/node@24.13.6)(alchemy@2.0.0-beta.88(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(effect@4.2.0)(ws@8.23.2))(effect@4.2.0)(typescript@7.0.2))(alchemy@2.0.0-beta.88(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(effect@4.2.0)(ws@8.23.2))(effect@4.2.0)(redis@6.4.0)
       alchemy:
         specifier: 2.0.0-beta.88
         version: 2.0.0-beta.88(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(effect@4.2.0)(ws@8.23.2)
@@ -688,24 +688,24 @@ packages:
   '@rolldown/pluginutils@1.1.2':
     resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
 
-  '@scwrap/client@0.19.0':
-    resolution: {integrity: sha512-rmrjL6FQY74cOQN8XbHS/nzZrI4hLJIlkJz1/SSDACD2Q9c7msduZAGo317a4IOpYNH9zA+maFMyKkODOWX1Yg==}
+  '@scwrap/client@0.20.0':
+    resolution: {integrity: sha512-FjRqPnLyOlsDEQppOJpYTy0xwTOfpJsniGu6seBcYHUODmEyuKWpcxzurXckL+1CvSDQIX4+0OBFaviyad0lrQ==}
     peerDependencies:
       effect: 4.2.0
 
-  '@scwrap/deploy@0.19.0':
-    resolution: {integrity: sha512-DlFUWrx8A7JqQpHBVS0Ji81x2hcZdzdEEKP5xw1nyFDJb3h9qNbeMlyIYUj+nny/1qoX+tXu0jX/V3pDNU78Qg==}
+  '@scwrap/deploy@0.20.0':
+    resolution: {integrity: sha512-Jffo1IwpJJu6fpcHr13jsoAniEzDqc6X7/SSs8BzVSYFpx7Em/HGjX1lQ21cwf3+7fVTbV6rjFBCrQRiYMXurA==}
     hasBin: true
     peerDependencies:
       effect: 4.2.0
 
-  '@scwrap/domain@0.19.0':
-    resolution: {integrity: sha512-+Gm7/kTZH9BxmV3K++E5B4zNxnbpTaW4KiRQwKUybpOMKuAiDGD2Mw6H9VUnPu/z1jXB9xEKEwDmIzpoO97nBQ==}
+  '@scwrap/domain@0.20.0':
+    resolution: {integrity: sha512-dwSFEdP5o8OFl7gzV2dQYC0BxJvOAOsPG920GXR5zTYVeesjtFm69QqbO+7UeYM/iXlfk9xqrFpQooDvM5ZMpg==}
     peerDependencies:
       effect: 4.2.0
 
-  '@scwrap/instance@0.19.0':
-    resolution: {integrity: sha512-EIFDaj5m4i7qTek85FQub224Omm4My8KuGhUGLqWYyWkQgqSWoDyHJ7xL2cabj7svmWmnmUDOo0ZGkzhWEp8vg==}
+  '@scwrap/instance@0.20.0':
+    resolution: {integrity: sha512-ZCEvXrgx4vSpZ/TrviyPQ+02FaoWWvakmGuBvS32CtGFdoR38+8h03O0iNqvfKNR/T3WQBTCCQB6vfr1kx7+Tw==}
     peerDependencies:
       '@alchemy.run/cloudflare': 2.0.0-beta.88
       alchemy: 2.0.0-beta.88
@@ -1472,31 +1472,31 @@ snapshots:
 
   '@rolldown/pluginutils@1.1.2': {}
 
-  '@scwrap/client@0.19.0(effect@4.2.0)':
+  '@scwrap/client@0.20.0(effect@4.2.0)':
     dependencies:
-      '@scwrap/domain': 0.19.0(effect@4.2.0)
+      '@scwrap/domain': 0.20.0(effect@4.2.0)
       effect: 4.2.0
 
-  '@scwrap/deploy@0.19.0(effect@4.2.0)':
+  '@scwrap/deploy@0.20.0(effect@4.2.0)':
     dependencies:
       '@effect/platform-node-shared': 4.2.0(effect@4.2.0)
-      '@scwrap/client': 0.19.0(effect@4.2.0)
-      '@scwrap/domain': 0.19.0(effect@4.2.0)
+      '@scwrap/client': 0.20.0(effect@4.2.0)
+      '@scwrap/domain': 0.20.0(effect@4.2.0)
       effect: 4.2.0
       esbuild: 0.21.5
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@scwrap/domain@0.19.0(effect@4.2.0)':
+  '@scwrap/domain@0.20.0(effect@4.2.0)':
     dependencies:
       effect: 4.2.0
 
-  '@scwrap/instance@0.19.0(@alchemy.run/cloudflare@2.0.0-beta.88(@cloudflare/workers-types@5.20261210.1)(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(@types/node@24.13.6)(alchemy@2.0.0-beta.88(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(effect@4.2.0)(ws@8.23.2))(effect@4.2.0)(typescript@7.0.2))(alchemy@2.0.0-beta.88(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(effect@4.2.0)(ws@8.23.2))(effect@4.2.0)(redis@6.4.0)':
+  '@scwrap/instance@0.20.0(@alchemy.run/cloudflare@2.0.0-beta.88(@cloudflare/workers-types@5.20261210.1)(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(@types/node@24.13.6)(alchemy@2.0.0-beta.88(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(effect@4.2.0)(ws@8.23.2))(effect@4.2.0)(typescript@7.0.2))(alchemy@2.0.0-beta.88(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(effect@4.2.0)(ws@8.23.2))(effect@4.2.0)(redis@6.4.0)':
     dependencies:
       '@alchemy.run/cloudflare': 2.0.0-beta.88(@cloudflare/workers-types@5.20261210.1)(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(@types/node@24.13.6)(alchemy@2.0.0-beta.88(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(effect@4.2.0)(ws@8.23.2))(effect@4.2.0)(typescript@7.0.2)
       '@effect/platform-node': 4.2.0(effect@4.2.0)(redis@6.4.0)
-      '@scwrap/deploy': 0.19.0(effect@4.2.0)
+      '@scwrap/deploy': 0.20.0(effect@4.2.0)
       alchemy: 2.0.0-beta.88(@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.4.0))(effect@4.2.0)(ws@8.23.2)
       effect: 4.2.0
     transitivePeerDependencies:

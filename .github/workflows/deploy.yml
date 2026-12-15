@@ -33,7 +33,7 @@ jobs:
       - if: env.DEPLOY != 'true'
         run: pnpm build
       - if: env.DEPLOY == 'true'
-        uses: J4K4-Dev/scwrap/actions/deploy@908f51f7aad00e8f11261e9d066b5a3a49c5c955 # v0.19.0
+        uses: J4K4-Dev/scwrap/actions/deploy@63802e8a4aa958914ed2e7565bf313fc64c0db03 # v0.20.0
         with:
           deploy: true
           instance: ${{ vars.SCWRAP_URL }}
